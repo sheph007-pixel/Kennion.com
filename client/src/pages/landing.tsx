@@ -9,7 +9,7 @@ import { Link } from "wouter";
 import { ArrowRight, ArrowUpRight, ChevronDown, X, Menu, MapPin, Mail, Check, Stethoscope, Smile, Eye, ShieldCheck, Accessibility, Wallet, Receipt, PiggyBank, MonitorSmartphone, Upload, Bandage, Ribbon, RefreshCw, HeartPulse, ConciergeBell, Hospital, Briefcase, BadgePlus, Video, Leaf, Headphones, LifeBuoy, Sparkles, Share2, Calculator, Bot, Globe, Presentation, Zap, FolderOpen, Send, Download, Timer, FileText, Search, SlidersHorizontal, UserCheck, LineChart, HeartHandshake, CalendarCheck, Clock, Phone } from "lucide-react";
 import { PARTNER_LOGOS, MEDICAL_CARRIERS, OTHER_CARRIERS, type PartnerLogo } from "@/lib/partner-logos";
 
-const QUOTE_URL = "https://app.kennion.com/quote";
+const QUOTE_URL = "https://app.bensync.com/quote";
 const KENNION_LOGO_URL = "/kennion-logo.svg";
 
 /* ── type scale ────────────────────────────────────────────────────── */
@@ -308,7 +308,7 @@ function AppMockup() {
             <span className="w-2.5 h-2.5 rounded-full bg-[#28c840]" />
           </div>
           <div className="mx-auto w-[46%] rounded-md bg-white border border-border px-3 py-1 text-[10.5px] text-muted-foreground text-center truncate">
-            app.kennion.com
+            app.bensync.com
           </div>
           <span className="w-10" />
         </div>

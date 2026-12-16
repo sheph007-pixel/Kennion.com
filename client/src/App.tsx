@@ -67,7 +67,7 @@ function PublicRoute({ component: Component }: { component: React.ComponentType 
   return <Component />;
 }
 
-const QUOTE_URL = "https://app.kennion.com/quote";
+const QUOTE_URL = "https://app.bensync.com/quote";
 
 function ExternalQuoteRedirect() {
   useEffect(() => {
@@ -80,7 +80,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={LandingPage} />
-      {/* The quote form now lives on app.kennion.com. */}
+      {/* The quote form now lives on app.bensync.com. */}
       <Route path="/quote" component={ExternalQuoteRedirect} />
       {/* Public self-registration is closed — prospects use the quote form. */}
       <Route path="/register" component={ExternalQuoteRedirect} />
