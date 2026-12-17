@@ -224,7 +224,7 @@ function Nav({ onContact }: { onContact: () => void }) {
     <header className="sticky top-0 z-40 border-b border-border bg-[hsl(var(--background))]">
       <div className="mx-auto max-w-[1320px] px-6 lg:px-10 flex items-center justify-between h-[68px] lg:h-[76px]">
         <Link href="/" className="flex items-center">
-          <img src={KENNION_LOGO_URL} alt="Kennion Benefit Advisors" className="h-6 lg:h-7 w-auto" />
+          <img src={KENNION_LOGO_URL} alt="Kennion Advisors" className="h-8 lg:h-10 w-auto" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-10">
@@ -1620,7 +1620,7 @@ function Footer({ onContact }: { onContact: () => void }) {
       <div className="mx-auto max-w-[1320px] px-6 lg:px-10">
         <div className="grid sm:grid-cols-2 md:grid-cols-[1.6fr_1fr_1fr] gap-x-10 gap-y-12 pb-14 lg:pb-16">
           <div className="sm:col-span-2 md:col-span-1">
-            <img src="/kennion-logo-white.svg" alt="Kennion Benefit Advisors" className="h-7 w-auto" />
+            <img src="/kennion-logo-white.svg" alt="Kennion Advisors" className="h-10 w-auto" />
             <div className="kn-caps text-white/40 mt-3">The Modern Benefits Broker</div>
             <a href={QUOTE_URL}
                className="mt-8 inline-flex items-center gap-2.5 text-[13px] font-semibold rounded-md bg-primary text-primary-foreground px-5 py-3 hover:bg-[hsl(var(--primary-hover))] transition-colors">
@@ -1648,7 +1648,7 @@ function Footer({ onContact }: { onContact: () => void }) {
           </div>
         </div>
 
-        <img src="/kennion-logo-white.svg" alt="" aria-hidden="true" className="block w-full h-auto opacity-[0.07] mb-10 lg:mb-14 select-none pointer-events-none" />
+        <img src="/kennion-wordmark-white.svg" alt="" aria-hidden="true" className="block w-full h-auto opacity-[0.07] mb-10 lg:mb-14 select-none pointer-events-none" />
 
         <div className="border-t border-white/10 py-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-[13px] text-white/40">
           <span>© {year} Kennion Benefit Advisors. All rights reserved.</span>
