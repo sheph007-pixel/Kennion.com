@@ -133,7 +133,7 @@ export default function RegisterPage() {
       <div className="relative mx-auto flex max-w-md flex-col items-center px-6 pt-16 pb-12">
         <div className="text-center text-white">
           <div className="text-2xl font-bold tracking-tight">
-            Kennion Benefit Advisors
+            Kennion Advisors
           </div>
           <div className="mt-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-white/70">
             Sales Portal
@@ -355,7 +355,7 @@ export default function RegisterPage() {
           </a>
         </div>
         <div className="mt-2 text-[10px] text-muted-foreground">
-          © {new Date().getFullYear()} Kennion Benefit Advisors
+          © {new Date().getFullYear()} Kennion Advisors
         </div>
       </div>
     </div>

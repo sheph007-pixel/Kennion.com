@@ -1,4 +1,4 @@
-// Kennion Benefit Advisors public marketing homepage.
+// Kennion Advisors public marketing homepage.
 // Positioning: a large, established, tech-forward benefits agency.
 // Lean page: hero with product visual, proof band, technology story,
 // options, how it works, CTA + contact, footer. Google Sans Flex type,
@@ -134,7 +134,7 @@ function ScheduleModal() {
           <div className="md:mt-6">
             <div className="text-[12.5px] font-semibold text-[hsl(var(--brand-accent-soft))]">Schedule A Call</div>
             <div className={`${H3} mt-1 text-[19px] md:text-[24px] leading-tight`}>Talk with Hunter Shepherd</div>
-            <div className="mt-1 text-[13px] text-white/60">President, Kennion Benefit Advisors</div>
+            <div className="mt-1 text-[13px] text-white/60">President, Kennion Advisors</div>
           </div>
           <ul className="hidden md:block mt-8 space-y-3.5 text-[14px] text-white/80">
             <li className="flex gap-3"><Clock size={17} className="mt-0.5 shrink-0 text-[hsl(var(--brand-accent-soft))]" /> 10-minute phone call</li>
@@ -1550,11 +1550,11 @@ const LEGAL_CONTENT: Record<string, { title: string; updated: string; sections: 
     sections: [
       { h: "Acceptance of Terms", b: "By accessing or using this website, you agree to be bound by these Terms of Use and our Privacy Policy. If you do not agree, please do not use the site." },
       { h: "Use of the Site", b: "You may use this site for lawful business inquiry and informational purposes. You may not scrape, copy, redistribute, reverse engineer, or otherwise misuse the site or its content. Automated access without our written permission is prohibited." },
-      { h: "Intellectual Property", b: "All content on this site, including text, graphics, logos, images, software, and design, is the property of Kennion Benefit Advisors or its licensors and is protected by U.S. and international copyright, trademark, and other intellectual property laws. You may not reproduce, modify, distribute, or create derivative works without our written consent." },
+      { h: "Intellectual Property", b: "All content on this site, including text, graphics, logos, images, software, and design, is the property of Kennion Advisors or its licensors and is protected by U.S. and international copyright, trademark, and other intellectual property laws. You may not reproduce, modify, distribute, or create derivative works without our written consent." },
       { h: "Informational Only", b: "Content and interactive features on this site are provided for general informational purposes only. They are not insurance quotes, contracts, or binding offers. Actual rates and eligibility are determined only after submission and underwriting review by the applicable carrier." },
       { h: "No Professional Advice", b: "Nothing on this site constitutes legal, tax, financial, or insurance advice. You should consult a qualified professional before making decisions based on information from this site." },
       { h: "Disclaimers", b: "This site is provided \"as is\" and \"as available,\" without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, or non-infringement. We do not warrant that the site will be uninterrupted, error-free, or free of viruses or other harmful components." },
-      { h: "Limitation of Liability", b: "To the fullest extent permitted by law, Kennion Benefit Advisors and its affiliates will not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of this site, even if we have been advised of the possibility of such damages." },
+      { h: "Limitation of Liability", b: "To the fullest extent permitted by law, Kennion Advisors and its affiliates will not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of this site, even if we have been advised of the possibility of such damages." },
       { h: "Governing Law", b: "These Terms are governed by the laws of the State of Alabama, without regard to its conflict of laws principles. Any dispute will be brought exclusively in the state or federal courts located in Jefferson County, Alabama." },
       { h: "Changes to These Terms", b: "We may revise these Terms at any time. Revisions take effect when posted. Your continued use of the site after revisions are posted constitutes acceptance of the updated Terms." },
       { h: "Contact", b: "Questions about these Terms can be directed to support@kennion.com." },
@@ -1651,7 +1651,7 @@ function Footer({ onContact }: { onContact: () => void }) {
         <img src="/kennion-wordmark-white.svg" alt="" aria-hidden="true" className="block w-full h-auto opacity-[0.07] mb-10 lg:mb-14 select-none pointer-events-none" />
 
         <div className="border-t border-white/10 py-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 text-[13px] text-white/40">
-          <span>© {year} Kennion Benefit Advisors. All rights reserved.</span>
+          <span>© {year} Kennion Advisors. All rights reserved.</span>
           <span className="hidden lg:inline">2828 Old 280 Court, Vestavia, AL 35243</span>
           <div className="flex items-center gap-6">
             <button onClick={() => setLegalOpen("privacy")} className="kn-link-rev hover:text-white/80 transition-colors">Privacy</button>

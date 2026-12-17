@@ -29,7 +29,7 @@ export function ProposalFooter() {
           >
             Support
           </a>
-          <span>© {new Date().getFullYear()} Kennion Benefit Advisors</span>
+          <span>© {new Date().getFullYear()} Kennion Advisors</span>
         </div>
       </div>
     </footer>

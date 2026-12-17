@@ -576,7 +576,7 @@ function Step4Acceptance({
         </p>
         <p>
           I confirm that the information submitted is accurate to the best of my knowledge and agree to notify
-          Kennion Benefit Advisors of any material changes. By continuing, the employer agrees to participate
+          Kennion Advisors of any material changes. By continuing, the employer agrees to participate
           in the Kennion Benefits Program and partner with Kennion to deliver high-quality, cost-effective
           benefits to our team.
         </p>

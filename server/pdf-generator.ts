@@ -163,7 +163,7 @@ export async function generateProposalPDF(data: ProposalData): Promise<{ filePat
       margins: { top: 40, bottom: 40, left: 50, right: 50 },
       info: {
         Title: `Health Benefits Proposal — ${data.group.companyName}`,
-        Author: "Kennion Benefit Advisors",
+        Author: "Kennion Advisors",
         Subject: "Group Health Insurance Proposal",
       },
     });
@@ -182,7 +182,7 @@ export async function generateProposalPDF(data: ProposalData): Promise<{ filePat
     // Header bar
     doc.rect(0, 0, doc.page.width, 80).fill(COLORS.headerBg);
     doc.font("Helvetica-Bold").fontSize(22).fillColor(COLORS.white);
-    doc.text("KENNION BENEFIT ADVISORS", 50, 25);
+    doc.text("KENNION ADVISORS", 50, 25);
     doc.font("Helvetica").fontSize(10).fillColor("#a0c4e8");
     doc.text("Group Health Benefits Proposal", 50, 52);
 
@@ -370,7 +370,7 @@ export async function generateProposalPDF(data: ProposalData): Promise<{ filePat
     const footerY = doc.page.height - 35;
     doc.font("Helvetica").fontSize(7).fillColor(COLORS.muted);
     doc.text(
-      `Kennion Benefit Advisors  |  Proposal for ${data.group.companyName}  |  Generated ${formatDate(new Date())}`,
+      `Kennion Advisors  |  Proposal for ${data.group.companyName}  |  Generated ${formatDate(new Date())}`,
       50, footerY, { width: pageW, align: "center" }
     );
     doc.text(

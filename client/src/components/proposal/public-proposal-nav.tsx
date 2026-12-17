@@ -12,7 +12,7 @@ export function PublicProposalNav() {
         <KennionLogo size="md" linkTo="/" />
         <div className="flex items-center gap-3">
           <span className="hidden text-xs text-muted-foreground sm:inline">
-            Proposal prepared by Kennion Benefit Advisors
+            Proposal prepared by Kennion Advisors
           </span>
           <ThemeToggle />
         </div>

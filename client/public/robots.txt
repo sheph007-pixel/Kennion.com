@@ -1,4 +1,4 @@
-# Kennion Benefit Advisors - robots.txt
+# Kennion Advisors - robots.txt
 # Only the marketing homepage is discoverable. Everything else is private:
 # authenticated dashboards, admin tooling, individual quote tokens, and the
 # API. The HTTP response on those routes also carries X-Robots-Tag: noindex

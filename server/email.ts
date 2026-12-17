@@ -2,7 +2,7 @@ import { Resend } from "resend";
 import { log } from "./index";
 
 // Using verified domain site.kennion.com
-const FROM_EMAIL = "Kennion Benefit Advisors <noreply@site.kennion.com>";
+const FROM_EMAIL = "Kennion Advisors <noreply@site.kennion.com>";
 
 function getResendClient() {
   const apiKey = process.env.RESEND_API_KEY;
@@ -30,11 +30,11 @@ export async function sendMagicLinkEmail(
     const result = await client.emails.send({
       from: FROM_EMAIL,
       to: toEmail,
-      subject: "Sign in to Kennion Benefit Advisors",
+      subject: "Sign in to Kennion Advisors",
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 480px; margin: 0 auto; padding: 40px 20px;">
           <div style="text-align: center; margin-bottom: 32px;">
-            <h2 style="color: #1e3a5f; margin: 0; font-size: 20px;">Kennion Benefit Advisors</h2>
+            <h2 style="color: #1e3a5f; margin: 0; font-size: 20px;">Kennion Advisors</h2>
           </div>
           <p style="color: #333; font-size: 16px; line-height: 1.5;">${greeting}</p>
           <p style="color: #333; font-size: 16px; line-height: 1.5;">Click the button below to securely sign in to your account:</p>
@@ -44,7 +44,7 @@ export async function sendMagicLinkEmail(
           <p style="color: #666; font-size: 14px; line-height: 1.5;">This link expires in 15 minutes and can only be used once.</p>
           <p style="color: #666; font-size: 14px; line-height: 1.5;">If you didn't request this, you can safely ignore this email.</p>
           <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 32px 0;" />
-          <p style="color: #999; font-size: 12px; text-align: center;">Kennion Benefit Advisors &mdash; Better Benefits, Lower Rates</p>
+          <p style="color: #999; font-size: 12px; text-align: center;">Kennion Advisors &mdash; Better Benefits, Lower Rates</p>
         </div>
       `,
     });
@@ -274,11 +274,11 @@ export async function sendApprovalGrantedEmail(p: {
     const result = await client.emails.send({
       from: FROM_EMAIL,
       to: p.toEmail,
-      subject: "You're approved · Kennion Benefit Advisors",
+      subject: "You're approved · Kennion Advisors",
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 480px; margin: 0 auto; padding: 40px 20px; color: #0f1828;">
           <div style="text-align: center; margin-bottom: 28px;">
-            <h2 style="color: #0e4992; margin: 0; font-size: 20px;">Kennion Benefit Advisors</h2>
+            <h2 style="color: #0e4992; margin: 0; font-size: 20px;">Kennion Advisors</h2>
           </div>
           <p style="font-size: 16px; line-height: 1.55;">${escapeHtml(greeting)}</p>
           <p style="font-size: 16px; line-height: 1.55;">Your Kennion account has been approved. You can now sign in and submit your group for a quote.</p>
@@ -289,7 +289,7 @@ export async function sendApprovalGrantedEmail(p: {
             If you have questions, reply to this email and our team will get back to you.
           </p>
           <p style="font-size: 11.5px; color: #5b6679; margin-top: 28px; padding-top: 16px; border-top: 1px solid #e5e7eb;">
-            Kennion Benefit Advisors &middot; Vestavia, AL
+            Kennion Advisors &middot; Vestavia, AL
           </p>
         </div>
       `,
