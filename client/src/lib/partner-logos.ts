@@ -3,6 +3,14 @@
 // size) plus Angle Health and Gravie. Files live in client/public/partners/.
 export type PartnerLogo = { n: string; f: string; w: number; h: number };
 
+/** Primary carriers: in every shuffle and spread evenly through the band, so
+ *  one or two are always on screen. A name with no logo file in
+ *  client/public/partners/ (and no PARTNER_LOGOS entry) is skipped until the
+ *  file is added. */
+export const PRIMARY_PARTNERS = [
+  "Blue Cross Blue Shield", "Aetna", "Cigna", "UnitedHealthcare", "Guardian", "VSP",
+];
+
 /** Always shown in every shuffle. */
 export const FEATURED_PARTNERS = ["UnitedHealthcare", "Angle Health", "Gravie"];
 

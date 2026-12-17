@@ -7,7 +7,7 @@
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
 import { Link } from "wouter";
 import { ArrowRight, ArrowUpRight, ChevronDown, X, Menu, MapPin, Mail, Check, Stethoscope, Smile, Eye, ShieldCheck, Accessibility, Wallet, Receipt, PiggyBank, MonitorSmartphone, Upload, Bandage, Ribbon, RefreshCw, HeartPulse, ConciergeBell, Hospital, Briefcase, BadgePlus, Video, Leaf, Headphones, LifeBuoy, Sparkles, Share2, Calculator, Bot, Globe, Presentation, Zap, FolderOpen, Send, Download, Timer, FileText, Search, SlidersHorizontal, UserCheck, LineChart, HeartHandshake, CalendarCheck, Clock, Phone } from "lucide-react";
-import { PARTNER_LOGOS, MEDICAL_CARRIERS, OTHER_CARRIERS, type PartnerLogo } from "@/lib/partner-logos";
+import { PARTNER_LOGOS, PRIMARY_PARTNERS, MEDICAL_CARRIERS, OTHER_CARRIERS, type PartnerLogo } from "@/lib/partner-logos";
 
 const QUOTE_URL = "https://app.bensync.com/quote";
 const KENNION_LOGO_URL = "/kennion-logo.svg";
@@ -472,17 +472,28 @@ function shuffled<T>(a: T[]): T[] {
   return r;
 }
 
-/** A random set: every medical carrier, then a mix weighted toward other
- *  carriers, all in random order. */
+/** A random set: the primary carriers, every medical carrier, then a mix
+ *  weighted toward other carriers. Order is random, but the primaries are
+ *  spaced evenly through the loop so some are always in view. */
 function shufflePartners(): PartnerLogo[] {
-  const medical = shuffled(PARTNER_LOGOS.filter((l) => MEDICAL_CARRIERS.includes(l.n)));
-  const carriers = shuffled(PARTNER_LOGOS.filter((l) => OTHER_CARRIERS.includes(l.n)));
-  const rest = shuffled(PARTNER_LOGOS.filter((l) => !MEDICAL_CARRIERS.includes(l.n) && !OTHER_CARRIERS.includes(l.n)));
-  const left = PARTNERS_SHOWN - medical.length;
+  const isPrimary = (l: PartnerLogo) => PRIMARY_PARTNERS.includes(l.n);
+  const primary = shuffled(PARTNER_LOGOS.filter(isPrimary));
+  const pool = PARTNER_LOGOS.filter((l) => !isPrimary(l));
+  const medical = shuffled(pool.filter((l) => MEDICAL_CARRIERS.includes(l.n)));
+  const carriers = shuffled(pool.filter((l) => OTHER_CARRIERS.includes(l.n)));
+  const rest = shuffled(pool.filter((l) => !MEDICAL_CARRIERS.includes(l.n) && !OTHER_CARRIERS.includes(l.n)));
+  const left = Math.max(0, PARTNERS_SHOWN - primary.length - medical.length);
   const nCarriers = Math.min(carriers.length, Math.ceil(left * 0.7));
-  const tail = shuffled([...carriers.slice(0, nCarriers), ...rest.slice(0, left - nCarriers)]);
-  // fully random order: medical carriers are always in the set, never parked up front
-  return shuffled([...medical, ...tail]);
+  const others = shuffled([...medical, ...carriers.slice(0, nCarriers), ...rest.slice(0, left - nCarriers)]);
+  if (!primary.length) return others;
+  // one primary per equal stretch of the loop, at a random spot inside it
+  const total = primary.length + others.length;
+  const stretch = total / primary.length;
+  const slots = new Set(primary.map((_, i) => Math.floor(i * stretch + Math.random() * stretch)));
+  const out: PartnerLogo[] = [];
+  let p = 0, o = 0;
+  for (let i = 0; i < total; i++) out.push(slots.has(i) && p < primary.length ? primary[p++] : o < others.length ? others[o++] : primary[p++]);
+  return out;
 }
 
 function PartnersBand() {
