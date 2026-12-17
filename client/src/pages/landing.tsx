@@ -224,7 +224,7 @@ function Nav({ onContact }: { onContact: () => void }) {
     <header className="sticky top-0 z-40 border-b border-border bg-[hsl(var(--background))]">
       <div className="mx-auto max-w-[1320px] px-6 lg:px-10 flex items-center justify-between h-[68px] lg:h-[76px]">
         <Link href="/" className="flex items-center">
-          <img src={KENNION_LOGO_URL} alt="Kennion Advisors" className="h-8 lg:h-10 w-auto" />
+          <img src={KENNION_LOGO_URL} alt="Kennion Advisors" className="h-10 w-auto" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-10">
@@ -245,8 +245,8 @@ function Nav({ onContact }: { onContact: () => void }) {
           </a>
         </div>
 
-        <button className="lg:hidden w-10 h-10 grid place-items-center -mr-2" onClick={() => setOpen(!open)} aria-label="Menu">
-          {open ? <X size={20} strokeWidth={1.8} /> : <Menu size={20} strokeWidth={1.8} />}
+        <button className="lg:hidden w-11 h-11 grid place-items-center -mr-2" onClick={() => setOpen(!open)} aria-label="Menu">
+          {open ? <X size={28} strokeWidth={2} /> : <Menu size={28} strokeWidth={2} />}
         </button>
       </div>
 
