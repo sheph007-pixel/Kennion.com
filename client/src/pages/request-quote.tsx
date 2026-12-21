@@ -137,7 +137,7 @@ export default function RequestQuotePage() {
     <div className="kn-landing min-h-screen antialiased">
       {/* Header */}
       <header className="border-b border-border">
-        <div className="mx-auto max-w-[1320px] px-6 lg:px-10 h-[68px] flex items-center justify-between">
+        <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 h-[68px] flex items-center justify-between">
           <Link href="/" className="flex items-center">
             <img src={KENNION_LOGO_URL} alt="Kennion Advisors" className="h-9 w-auto" />
           </Link>
@@ -147,7 +147,7 @@ export default function RequestQuotePage() {
         </div>
       </header>
 
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-12 gap-y-14 lg:gap-x-10 items-start">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-12 gap-y-14 lg:gap-x-10 items-start">
         {/* Left: pitch */}
         <div className="lg:col-span-5">
           <div className="flex items-baseline gap-4 kn-caps text-muted-foreground">

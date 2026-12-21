@@ -222,7 +222,7 @@ function Nav({ onContact }: { onContact: () => void }) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-[hsl(var(--background))]">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10 flex items-center justify-between h-[68px] lg:h-[76px]">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 flex items-center justify-between h-[68px] lg:h-[76px]">
         <Link href="/" className="flex items-center">
           <img src={KENNION_LOGO_URL} alt="Kennion Advisors" className="h-10 w-auto" />
         </Link>
@@ -427,7 +427,7 @@ function AppMockup() {
 function Hero() {
   return (
     <section className="relative overflow-hidden">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10 pt-12 lg:pt-24 pb-16 lg:pb-24 grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 items-center">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 pt-12 lg:pt-24 pb-16 lg:pb-24 grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 items-center">
         <div className="lg:col-span-6">
           <Reveal delay={90}>
             <h1 className="font-display font-semibold tracking-[-0.01em] leading-[1.05] text-[clamp(2.5rem,8vw,4.6rem)]">
@@ -583,7 +583,7 @@ function Problem() {
   ];
   return (
     <section className="py-20 lg:py-28">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <SectionIntro
           label="The Problem"
           className="mb-14 lg:mb-20"
@@ -705,7 +705,7 @@ function HowWeDoIt() {
   ];
   return (
     <section id="how" className="relative overflow-hidden bg-[hsl(var(--ink))] text-white py-20 lg:py-32">
-      <div className="relative mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <SectionIntro
           dark
           label="How We Do It"
@@ -764,14 +764,14 @@ function Options() {
 
   return (
     <section id="what" className="bg-white py-20 lg:py-32">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <SectionIntro
           label="What We Do"
           title={<>Your employee benefits program,<br className="hidden md:block" />{" "}<span style={{ color: "hsl(var(--brand-accent))" }}>built and run for you.</span></>}
           sub="Every type of coverage your employees expect, plus programs we've built with top carriers that most brokers can't offer."
         />
       </div>
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10 mt-12 lg:mt-16">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 mt-12 lg:mt-16">
         {/* the big three */}
         <div className="grid grid-cols-3 gap-3 lg:gap-4">
           {top.map(([Icon, t], i) => (
@@ -1136,7 +1136,7 @@ function BenSync() {
   return (
     <section id="bensync" className="relative overflow-hidden py-20 lg:py-32">
       <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-[38%] -translate-x-1/2 w-[900px] h-[600px] rounded-full opacity-60 blur-3xl" style={{ background: `radial-gradient(closest-side, hsl(var(--brand-accent) / .16), transparent)` }} />
-      <div className="relative mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="relative mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <SectionIntro
           label="BenSync"
           badge={<img src="/bensync-wordmark-color.png" alt="BenSync" width={240} height={56} className="mx-auto h-[44px] lg:h-[60px] w-auto" />}
@@ -1243,7 +1243,7 @@ function WhyKennion() {
   ];
   return (
     <section id="why" className="py-20 lg:py-32">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <SectionIntro
           label="Why Kennion"
           className="mb-14 lg:mb-20"
@@ -1498,7 +1498,7 @@ function ContactModal({ open, onClose }: { open: boolean; onClose: () => void })
 function FinalCTA({ onContact }: { onContact: () => void }) {
   return (
     <section id="contact" className="relative overflow-hidden bg-[hsl(var(--navy2))] text-white py-20 lg:py-28">
-      <div className="relative mx-auto max-w-[1320px] px-6 lg:px-10 grid lg:grid-cols-12 gap-y-12 lg:gap-x-16 items-center">
+      <div className="relative mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10 grid lg:grid-cols-12 gap-y-12 lg:gap-x-16 items-center">
         <div className="lg:col-span-7">
         <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-3.5 py-1.5 text-[12.5px] font-semibold text-[hsl(var(--brand-accent-soft))]">
           <span className="h-1.5 w-1.5 rounded-full bg-[hsl(var(--brand-accent-soft))]" />
@@ -1628,7 +1628,7 @@ function Footer({ onContact }: { onContact: () => void }) {
   const [legalOpen, setLegalOpen] = useState<string | null>(null);
   return (
     <footer className="bg-[hsl(var(--ink))] text-white pt-16 lg:pt-20 overflow-hidden">
-      <div className="mx-auto max-w-[1320px] px-6 lg:px-10">
+      <div className="mx-auto max-w-[1320px] min-[1700px]:max-w-[1520px] px-6 lg:px-10">
         <div className="grid sm:grid-cols-2 md:grid-cols-[1.6fr_1fr_1fr] gap-x-10 gap-y-12 pb-14 lg:pb-16">
           <div className="sm:col-span-2 md:col-span-1">
             <img src="/kennion-logo-white.svg" alt="Kennion Advisors" className="h-10 w-auto" />
